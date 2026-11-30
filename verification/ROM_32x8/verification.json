@@ -1,0 +1,47 @@
+{
+ "size": "ROM_32x8",
+ "hex": "contents/ROM_32x8_random.hex",
+ "contents_sha": "2270a5e35f9bd6fb",
+ "gds_readback_match": true,
+ "gds_readback_wrong_bits": 0,
+ "etri_drc": 0,
+ "etri_lvs": "CORRECT",
+ "native_lvs": "MATCH",
+ "rtl_tb": "PASS ROM_32x8: 64 reads, 0 errors",
+ "xyce_read": {
+  "ss": {
+   "corner": "ss",
+   "words": 32,
+   "bits": 256,
+   "wrong_bits": 0,
+   "wrong_words": 0,
+   "period_ns": 50.0,
+   "runtime_s": 237.9,
+   "netlist": "ROM_32x8/netlist/ROM_32x8_layout.spi",
+   "table": "ROM_32x8/readout/read_ss_table.csv"
+  },
+  "tt": {
+   "corner": "tt",
+   "words": 32,
+   "bits": 256,
+   "wrong_bits": 0,
+   "wrong_words": 0,
+   "period_ns": 50.0,
+   "runtime_s": 226.4,
+   "netlist": "ROM_32x8/netlist/ROM_32x8_layout.spi",
+   "table": "ROM_32x8/readout/read_tt_table.csv"
+  },
+  "ff": {
+   "corner": "ff",
+   "words": 32,
+   "bits": 256,
+   "wrong_bits": 0,
+   "wrong_words": 0,
+   "period_ns": 50.0,
+   "runtime_s": 234.0,
+   "netlist": "ROM_32x8/netlist/ROM_32x8_layout.spi",
+   "table": "ROM_32x8/readout/read_ff_table.csv"
+  }
+ },
+ "bitmap": "ROM_32x8/ROM_32x8_bitmap.png"
+}

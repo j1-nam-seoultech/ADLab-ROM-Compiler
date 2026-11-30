@@ -1,0 +1,11 @@
+{
+ "corner": "ss",
+ "words": 16,
+ "bits": 256,
+ "wrong_bits": 0,
+ "wrong_words": 0,
+ "period_ns": 50.0,
+ "runtime_s": 70.9,
+ "netlist": "ROM_16x16/netlist/ROM_16x16_layout.spi",
+ "table": "ROM_16x16/readout/read_ss_table.csv"
+}

@@ -1,0 +1,69 @@
+
+
+==================================================================================
+=== CALIBRE::DRC-H SUMMARY REPORT
+===
+Execution Date/Time:       Mon Nov 30 23:46:25 2026
+Calibre Version:           v2019.4_36.18    Mon Dec 2 17:25:28 PST 2019
+Rule File Pathname:        runset.cal
+Rule File Title:           
+Layout System:             GDS
+Layout Path(s):            <ADLAB_ROOT>/examples/final/rom_compiler/verification/ROM_32x32/gds/ROM_32x32.gds
+Layout Primary Cell:       ROM_32x32
+Current Directory:         <ADLAB_ROOT>/examples/final/rom_compiler/verification/ROM_32x32/signoff/antenna
+User Name:                 <user>
+Maximum Results/RuleCheck: ALL
+Maximum Result Vertices:   4096
+DRC Results Database:      ROM_32x32_antenna.db (ASCII)
+Layout Depth:              ALL
+Text Depth:                PRIMARY
+Summary Report File:       ROM_32x32_antenna.rep (REPLACE)
+Geometry Flagging:         ACUTE = NO  SKEW = NO  ANGLED = NO  OFFGRID = NO
+                           NONSIMPLE POLYGON = NO  NONSIMPLE PATH = NO
+Excluded Cells:           
+CheckText Mapping:         COMMENT TEXT + RULE FILE INFORMATION
+Layers:                    MEMORY-BASED
+Keep Empty Checks:         YES
+----------------------------------------------------------------------------------
+--- RUNTIME WARNINGS
+---
+----------------------------------------------------------------------------------
+--- ORIGINAL LAYER STATISTICS
+---
+LAYER DIODE ... TOTAL Original Geometry Count = 0    (0)
+LAYER BJT ..... TOTAL Original Geometry Count = 0    (0)
+LAYER CAP ..... TOTAL Original Geometry Count = 0    (0)
+LAYER PSD ..... TOTAL Original Geometry Count = 51   (1960)
+LAYER ACT ..... TOTAL Original Geometry Count = 104  (4067)
+LAYER NSD ..... TOTAL Original Geometry Count = 43   (2025)
+LAYER POLY2 ... TOTAL Original Geometry Count = 0    (0)
+LAYER POLY1 ... TOTAL Original Geometry Count = 82   (2459)
+LAYER CONT .... TOTAL Original Geometry Count = 811  (15809)
+LAYER MET1 .... TOTAL Original Geometry Count = 764  (7560)
+LAYER MET2 .... TOTAL Original Geometry Count = 1029 (2927)
+LAYER MET3 .... TOTAL Original Geometry Count = 934  (1306)
+LAYER VIA1 .... TOTAL Original Geometry Count = 625  (1942)
+LAYER VIA2 .... TOTAL Original Geometry Count = 491  (739)
+----------------------------------------------------------------------------------
+--- RULECHECK RESULTS STATISTICS
+---
+RULECHECK ANT_01 ...... TOTAL Result Count = 0 (0)
+RULECHECK ANT_02_1 .... TOTAL Result Count = 0 (0)
+RULECHECK ANT_02_2 .... TOTAL Result Count = 0 (0)
+RULECHECK ANT_02_3 .... TOTAL Result Count = 0 (0)
+RULECHECK ANT_03_1 .... TOTAL Result Count = 0 (0)
+RULECHECK ANT_03_2 .... TOTAL Result Count = 0 (0)
+RULECHECK ANT_03_3 .... TOTAL Result Count = 0 (0)
+RULECHECK ANT_04 ...... TOTAL Result Count = 0 (0)
+RULECHECK ANT_05_1 .... TOTAL Result Count = 0 (0)
+RULECHECK ANT_05_2 .... TOTAL Result Count = 0 (0)
+RULECHECK ANT_06_01 ... TOTAL Result Count = 0 (0)
+RULECHECK ANT_06_02 ... TOTAL Result Count = 0 (0)
+----------------------------------------------------------------------------------
+--- SUMMARY
+---
+TOTAL CPU Time:                  1
+TOTAL REAL Time:                 1
+TOTAL Original Layer Geometries: 4934 (40794)
+TOTAL DRC RuleChecks Executed:   12
+TOTAL DRC Results Generated:     0 (0)

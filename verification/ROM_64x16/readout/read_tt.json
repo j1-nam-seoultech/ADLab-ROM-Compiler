@@ -1,0 +1,11 @@
+{
+ "corner": "tt",
+ "words": 64,
+ "bits": 1024,
+ "wrong_bits": 0,
+ "wrong_words": 0,
+ "period_ns": 50.0,
+ "runtime_s": 413.1,
+ "netlist": "ROM_64x16/netlist/ROM_64x16_layout.spi",
+ "table": "ROM_64x16/readout/read_tt_table.csv"
+}

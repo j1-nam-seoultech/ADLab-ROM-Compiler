@@ -1,0 +1,11 @@
+{
+ "corner": "ff",
+ "words": 16,
+ "bits": 256,
+ "wrong_bits": 0,
+ "wrong_words": 0,
+ "period_ns": 50.0,
+ "runtime_s": 74.8,
+ "netlist": "ROM_16x16/netlist/ROM_16x16_layout.spi",
+ "table": "ROM_16x16/readout/read_ff_table.csv"
+}
