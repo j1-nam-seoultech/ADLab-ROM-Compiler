@@ -12,6 +12,27 @@ It generates hard blocks for core-level integration (no pad ring) in twelve fixe
 
 Windows 사용자는 Releases에서 `..._windows_exe.zip`을 받아 풀고 `ADLab_ROM_Compiler.exe`를 실행하세요.
 
+## Screenshots
+
+The GUI after compiling ROM_16x16: pick a size, edit the contents, press Compile, and look
+through the results in the tabs.
+
+**Layout:** chip_top snapshot of the final GDS with every pin labelled.
+
+![Layout tab](docs/screenshots/gui_layout.png)
+
+| Section block diagram | Contents editor |
+|---|---|
+| ![Section block diagram](docs/screenshots/gui_sections.png) | ![Contents editor](docs/screenshots/gui_contents.png) |
+| **Slides** (paged in the window) | **Results** (sign-off, timing, block package) |
+| ![Slides](docs/screenshots/gui_slides.png) | ![Results](docs/screenshots/gui_results.png) |
+
+**All twelve sizes** (same scale per column count) and **area / timing over the sizes:**
+
+![All sizes](docs/screenshots/all_sizes_chip_top.png)
+
+![Scaling](docs/screenshots/scaling.png)
+
 ## What it produces
 
 For every compile: timing libraries (`.lib`, ss/tt/ff), `.lef`, a Verilog model with
