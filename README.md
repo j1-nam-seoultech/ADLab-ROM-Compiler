@@ -6,11 +6,19 @@ It generates hard blocks for core-level integration (no pad ring) in twelve fixe
 
 ## Download
 
-**Windows 10/11 (64-bit):** download `ADLab_ROM_Compiler_<version>_windows_exe.zip` from
-**[Releases](https://github.com/j1-nam-seoultech/ADLab-ROM-Compiler/releases)**, unzip, and run
-`ADLab_ROM_Compiler.exe`. Nothing else to install.
+From **[Releases](https://github.com/j1-nam-seoultech/ADLab-ROM-Compiler/releases)**. Nothing else to install.
 
-Windows 사용자는 Releases에서 `..._windows_exe.zip`을 받아 풀고 `ADLab_ROM_Compiler.exe`를 실행하세요.
+- **Windows 10/11 (64-bit):** download `ADLab_ROM_Compiler_<version>_windows_exe.zip`, unzip, and run
+  `ADLab_ROM_Compiler.exe`.
+- **Linux (x86-64, glibc 2.17 or newer):** download `ADLab_ROM_Compiler_<version>_linux_exe.tar.gz`, then
+  `tar xzf ADLab_ROM_Compiler_<version>_linux_exe.tar.gz && cd ADLab_ROM_Compiler && ./ADLab_ROM_Compiler`.
+- **User manual:** `ADLab_ROM_Compiler_User_Manual_<version>.pdf` (English) and
+  `ADLab_ROM_Compiler_User_Manual_<version>_ko.pdf` (한국어): installation, a worked example
+  (7-segment decoder ROM), GUI, contents format, command line, outputs, integration, verification,
+  troubleshooting.
+
+Windows 사용자는 `..._windows_exe.zip`을 풀고 `ADLab_ROM_Compiler.exe`를, Linux 사용자는 `..._linux_exe.tar.gz`를
+풀고 `./ADLab_ROM_Compiler`를 실행하세요. 한국어 사용설명서는 `..._User_Manual_<version>_ko.pdf`입니다.
 
 ## Screenshots
 
